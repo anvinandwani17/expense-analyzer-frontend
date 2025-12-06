@@ -16,7 +16,8 @@ export default function Home() {
   const [loading, setLoading] = useState(false);
 
   // Local backend URL – change to Render URL after deployment
-  const BACKEND_URL = "http://127.0.0.1:5000";
+ const BACKEND_URL = "https://expense-analyzer-backend-390x.onrender.com";
+
 
   // ---------- API CALLS ----------
 
